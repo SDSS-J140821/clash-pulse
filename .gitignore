@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build & Dependencies
+.build/
+DerivedData/
+dist/
+node_modules/
+target/
+
+# IDE & Local config
+.vscode/
+.idea/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+.env
+.env.local
